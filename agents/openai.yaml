@@ -1,0 +1,4 @@
+interface:
+  display_name: "Formal Report PPT Builder"
+  short_description: "Academic and industrial report PPTs with editable foregrounds and QA."
+  default_prompt: "Use $formal-report-ppt-builder to build an academic or industrial formal-report PPTX with stable backgrounds, native editable foregrounds, preview export, contact sheet, and object-level QA."
